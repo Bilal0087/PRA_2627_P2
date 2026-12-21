@@ -9,8 +9,9 @@ using namespace std;
 template <typename V> 
 class TableEntry {
     public:
+
         string key;
-	V value;
+		V value;
 
     TableEntry(){
   key = "";
@@ -28,7 +29,7 @@ value = V{};
 this->value = value;     
     }
 
-friend bool operator==(const TableEntry<V>& T1, const TableEntry<V>& T2){
+friend bool operator==(const TableEntry<V>& T1, const TableEntry<V>& T2){        // los dos siguinetes métodos son independientes del valor 
 if(T1.key == T2.key)
 return true;
 
@@ -49,7 +50,13 @@ return out;
 
 }
 
+friend bool operator<(const TableEntry<V>& te1, const TableEntry<V>& te2){
+    return te1.key < te2.key;
+}
 
+friend bool operator>(const TableEntry<V>& te1, const TableEntry<V>& te2){
+    return te1.key > te2.key;
+}
 
 };
 

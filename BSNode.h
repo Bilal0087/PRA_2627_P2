@@ -8,13 +8,10 @@ using namespace std;
 
 template <typename T>
 class BSNode{
-	private:
-
+	public:
 	T elem;
 BSNode<T>* left;
 BSNode<T>* right;
-
-	public:
 
 BSNode (T elem, BSNode<T>* left = nullptr, BSNode<T>* right = nullptr){			// Constructor , mira nota c/c++ para conocer más sobre la cabecera 
 
